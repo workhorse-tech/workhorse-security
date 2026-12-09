@@ -18,6 +18,6 @@ jobs:
     name: security
     permissions:
       contents: read
-    uses: InStrand/workhorse-security/.github/workflows/security.yml@PACK_COMMIT
+    uses: workhorse-tech/workhorse-security/.github/workflows/security.yml@PACK_COMMIT
     with:
       pack-ref: PACK_COMMIT

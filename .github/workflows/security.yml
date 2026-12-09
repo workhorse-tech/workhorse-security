@@ -11,7 +11,7 @@ on:
       pack-repository:
         description: The repository that holds the pack.
         type: string
-        default: InStrand/workhorse-security
+        default: workhorse-tech/workhorse-security
       pack-ref:
         description: The commit of the pack to run. A caller in another repository sets this to the commit it pins in its `uses:` line.
         type: string
